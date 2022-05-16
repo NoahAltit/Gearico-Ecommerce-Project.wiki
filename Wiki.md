@@ -1,1 +1,0 @@
-[Home](https://github.com/NoahAltit/Gearico-Ecommerce-Project/wiki/)
